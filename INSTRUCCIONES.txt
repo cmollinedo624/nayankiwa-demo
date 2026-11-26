@@ -1,0 +1,5 @@
+NAYANKIWA — demostración web
+1. Crear repositorio GitHub y subir los archivos de esta carpeta (app.py, modelo.py, requirements.txt, logo.jpeg, aguayo.jpg).
+2. Entrar a https://share.streamlit.io/ con GitHub, crear una app desde el repositorio y seleccionar app.py.
+3. Compartir la URL que Streamlit asigna. No se requiere instalación para visitantes.
+Datos ficticios precargados. Cada sesión tiene una base SQLite temporal independiente; no hay persistencia garantizada ni LLM real. No ingresar datos personales o reales.
